@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hola, soy David Framit 👋
 
-<!--
-**Etniano/Etniano** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrollador web con formación en **Desarrollo de Aplicaciones Web (DAW)** y el **Curso Pro Web de Codenotch**. Me gusta construir aplicaciones web y móviles completas, del frontend a la API.
 
-Here are some ideas to get you started:
+## 🛠️ Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Frontend:** React, Angular, JavaScript, HTML y CSS
+- **Backend:** Node.js y API REST
+- **Móvil:** Expo / React Native
+
+## 🚀 Proyecto destacado
+
+### Jurdeles
+Aplicación web y móvil desarrollada con Expo / React Native.
+
+👉 [Ver Jurdeles en la web](https://sunny-horse-91cd6c.netlify.app/)
+
+## 🌐 Encuéntrame
+
+- **Portfolio:** [davidframit.me](https://davidframit.me)
+- **LinkedIn:** [linkedin.com/in/david-framit](https://www.linkedin.com/in/david-framit/)
+- **Contacto:** a través de mi [web](https://davidframit.me)
+
+Actualmente busco oportunidades como desarrollador web. ¡Hablemos!
