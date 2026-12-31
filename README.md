@@ -1,8 +1,8 @@
 # Hola, soy David Framit 👋
 
-Desarrollador web con formación en **Desarrollo de Aplicaciones Web (DAW)** y el **Curso Pro Web de Codenotch**. Me gusta construir aplicaciones web y móviles completas, del frontend a la API.
+Desarrollador web con formación en el **bootcamp Curso Pro Web de Codenotch**. Me gusta construir aplicaciones web y móviles completas, del frontend a la API.
 
-## 🛠️ Stack
+## 🛠 Stack
 
 - **Frontend:** React, Angular, JavaScript, HTML y CSS
 - **Backend:** Node.js y API REST
@@ -13,12 +13,8 @@ Desarrollador web con formación en **Desarrollo de Aplicaciones Web (DAW)** y e
 ### Jurdeles
 Aplicación web y móvil desarrollada con Expo / React Native.
 
-👉 [Ver Jurdeles en la web](https://sunny-horse-91cd6c.netlify.app/)
-
-## 🌐 Encuéntrame
+## 📫 Contacto
 
 - **Portfolio:** [davidframit.me](https://davidframit.me)
-- **LinkedIn:** [linkedin.com/in/david-framit](https://www.linkedin.com/in/david-framit/)
-- **Contacto:** a través de mi [web](https://davidframit.me)
-
-Actualmente busco oportunidades como desarrollador web. ¡Hablemos!
+- **LinkedIn:** [David Framit Rodríguez](https://www.linkedin.com/in/david-framit-rodriguez)
+- **Email:** davidframit@gmail.com
